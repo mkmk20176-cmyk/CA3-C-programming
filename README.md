@@ -7,4 +7,5 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2235-add-two-integers](https://github.com/mkmk20176-cmyk/CA3-C-programming/tree/main/2235-add-two-integers/) | Easy |
+| [2469-convert-the-temperature](https://github.com/mkmk20176-cmyk/CA3-C-programming/tree/main/2469-convert-the-temperature/) | Easy |
 <!---LeetCode Topics End-->
