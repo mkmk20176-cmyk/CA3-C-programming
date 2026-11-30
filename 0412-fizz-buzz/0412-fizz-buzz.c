@@ -2,15 +2,12 @@
 #include <stdlib.h>
 #include <string.h>
 
-/**
- * Note: The returned array must be malloced, assume caller calls free().
- */
+
 char** fizzBuzz(int n, int* returnSize) {
     *returnSize = n;
     char** answer = (char**)malloc(n * sizeof(char*));
 
     for (int i = 1; i <= n; i++) {
-        // Max string length is "FizzBuzz" (8 chars + '\0' = 9 bytes)
         answer[i - 1] = (char*)malloc(9 * sizeof(char));
 
         if (i % 15 == 0) {
